@@ -1,0 +1,12 @@
+# environment
+.env
+.env.example
+.venv/
+__pycache__/
+*.pyc
+
+# generated artifacts
+chroma_db/
+
+# OS
+.DS_Store
